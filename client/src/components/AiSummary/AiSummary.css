@@ -1,0 +1,42 @@
+.ai-section { animation: fade-up 0.4s 0.08s ease both; }
+
+.ai-card {
+  padding: var(--sp-5);
+  background: linear-gradient(135deg, rgba(59,130,246,0.07) 0%, rgba(139,92,246,0.07) 100%);
+  border: 1px solid rgba(59, 130, 246, 0.22);
+  border-radius: var(--radius);
+  position: relative;
+  overflow: hidden;
+}
+.ai-card::after {
+  content: '✦';
+  position: absolute;
+  top: 14px; right: 22px;
+  font-size: 3.5rem;
+  color: var(--clr-accent-2);
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+.ai-card-header { display: flex; align-items: center; gap: var(--sp-3); margin-bottom: var(--sp-3); }
+
+.ai-badge {
+  background: linear-gradient(135deg, var(--clr-accent), var(--clr-accent-2));
+  color: #fff;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 100px;
+  letter-spacing: 0.02em;
+}
+
+.ai-tag {
+  font-size: 0.74rem;
+  color: var(--clr-text-3);
+  background: var(--clr-surface-2);
+  padding: 3px 9px;
+  border-radius: 100px;
+  border: 1px solid var(--clr-border);
+}
+
+.ai-body { font-size: 0.95rem; color: var(--clr-text-2); line-height: 1.75; }

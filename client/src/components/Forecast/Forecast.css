@@ -1,0 +1,35 @@
+.forecast-scroll-wrap {
+  overflow-x: auto;
+  padding-bottom: var(--sp-2);
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--clr-surface-3) transparent;
+}
+.forecast-grid { display: flex; gap: var(--sp-3); min-width: max-content; }
+
+.no-data { color: var(--clr-text-3); font-size: 0.85rem; }
+
+.forecast-card {
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-sm);
+  padding: var(--sp-4);
+  min-width: 115px;
+  text-align: center;
+  transition: all var(--trans);
+}
+.forecast-card:hover {
+  border-color: var(--clr-accent);
+  background: var(--clr-surface-2);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+.forecast-card.today { border-color: var(--clr-accent); background: rgba(59, 130, 246, 0.06); }
+
+.fc-day  { font-size: 0.75rem; font-weight: 600; color: var(--clr-text-3); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: var(--sp-2); }
+.fc-icon { font-size: 2.2rem; margin-bottom: var(--sp-2); display: block; }
+.fc-temps { display: flex; gap: var(--sp-2); justify-content: center; align-items: baseline; }
+.fc-high  { font-size: 0.98rem; font-weight: 700; color: var(--clr-text); }
+.fc-low   { font-size: 0.83rem; color: var(--clr-text-3); }
+.fc-desc  { font-size: 0.7rem; color: var(--clr-text-3); margin-top: var(--sp-1); text-transform: capitalize; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fc-rain  { font-size: 0.7rem; color: #60a5fa; margin-top: var(--sp-1); }

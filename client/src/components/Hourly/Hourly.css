@@ -1,0 +1,25 @@
+.hourly-scroll-wrap {
+  overflow-x: auto;
+  padding-bottom: var(--sp-2);
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--clr-surface-3) transparent;
+}
+.hourly-grid { display: flex; gap: var(--sp-2); min-width: max-content; }
+
+.hourly-item {
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-sm);
+  padding: var(--sp-3) var(--sp-4);
+  min-width: 76px;
+  text-align: center;
+  transition: all var(--trans);
+}
+.hourly-item:hover { border-color: var(--clr-accent); background: var(--clr-surface-2); }
+.hourly-item.now   { border-color: var(--clr-accent); background: rgba(59, 130, 246, 0.07); }
+
+.hi-time { font-size: 0.7rem;  color: var(--clr-text-3); font-weight: 600; text-transform: uppercase; }
+.hi-icon { font-size: 1.55rem; margin: var(--sp-2) 0; display: block; }
+.hi-temp { font-size: 0.9rem;  font-weight: 600; color: var(--clr-text); }
+.hi-rain { font-size: 0.67rem; color: #60a5fa; margin-top: 2px; }

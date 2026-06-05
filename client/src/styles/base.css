@@ -1,0 +1,64 @@
+/* =============================================================
+   base.css  —  CSS custom properties, reset, body, links
+   ============================================================= */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --clr-bg:        #070d1a;
+  --clr-surface:   #111927;
+  --clr-surface-2: #172033;
+  --clr-surface-3: #1e2d45;
+
+  --clr-border:    rgba(255, 255, 255, 0.07);
+  --clr-border-2:  rgba(255, 255, 255, 0.13);
+
+  --clr-accent:      #3b82f6;
+  --clr-accent-dark: #2563eb;
+  --clr-accent-glow: rgba(59, 130, 246, 0.22);
+  --clr-accent-2:    #8b5cf6;
+
+  --clr-success: #22c55e;
+  --clr-warning: #f59e0b;
+  --clr-danger:  #ef4444;
+
+  --clr-text:   #f1f5f9;
+  --clr-text-2: #94a3b8;
+  --clr-text-3: #64748b;
+
+  --sp-1: 4px;  --sp-2: 8px;  --sp-3: 12px; --sp-4: 16px;
+  --sp-5: 24px; --sp-6: 32px; --sp-7: 48px;
+
+  --radius:    16px;
+  --radius-sm: 10px;
+  --radius-xs: 6px;
+
+  --shadow-card: 0 4px 32px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 0 48px rgba(59, 130, 246, 0.12);
+
+  --trans:      0.18s ease;
+  --trans-slow: 0.35s ease;
+
+  --max-w:    1280px;
+  --header-h: 64px;
+}
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--clr-bg);
+  background-image:
+    radial-gradient(ellipse at 15% 0%,   rgba(59, 130, 246, 0.08) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 100%, rgba(139, 92, 246, 0.06) 0%, transparent 55%);
+  color: var(--clr-text);
+  line-height: 1.55;
+  min-height: 100vh;
+}
+
+a { color: var(--clr-accent); text-decoration: none; }
+a:hover { text-decoration: underline; }

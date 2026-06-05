@@ -1,0 +1,14 @@
+.footer {
+  border-top: 1px solid var(--clr-border);
+  padding: var(--sp-4) var(--sp-5);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.76rem;
+  color: var(--clr-text-3);
+}
+.last-updated { font-size: 0.74rem; }
+
+@media (max-width: 640px) {
+  .footer { flex-direction: column; gap: var(--sp-1); text-align: center; }
+}
